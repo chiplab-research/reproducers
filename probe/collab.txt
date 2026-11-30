@@ -1,1 +1,2 @@
 Lab test: does a clab-A16 push onto a vera-rubin PR start a workflow run. This PR will be closed unmerged.
+Second commit: pushed by the collaborator account.
